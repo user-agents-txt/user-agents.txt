@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/user-agents-txt/user.agents.txt/main/assets/logo-dark.svg">
-  <img src="https://raw.githubusercontent.com/user-agents-txt/user.agents.txt/main/assets/logo.svg" alt="user-agents.txt logo" width="96" height="96">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/user-agents-txt/user-agents.txt/main/assets/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/user-agents-txt/user-agents.txt/main/assets/logo.svg" alt="user-agents.txt logo" width="96" height="96">
 </picture>
 
 # user-agents.txt
@@ -12,7 +12,7 @@
 Free, open lists of bot user-agents: AI bots, search engines, SEO tools, monitoring, link previews and more.<br>
 One pattern per line. Ready for `grep`, firewalls, WAFs and log filters.
 
-[![CI](https://github.com/user-agents-txt/user.agents.txt/actions/workflows/ci.yml/badge.svg)](https://github.com/user-agents-txt/user.agents.txt/actions/workflows/ci.yml)
+[![CI](https://github.com/user-agents-txt/user-agents.txt/actions/workflows/ci.yml/badge.svg)](https://github.com/user-agents-txt/user-agents.txt/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/user-agents.txt.svg)](https://www.npmjs.com/package/user-agents.txt)
 [![Lists: CC0](https://img.shields.io/badge/lists-CC0--1.0-blue.svg)](LICENSE-DATA)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
@@ -21,7 +21,7 @@ One pattern per line. Ready for `grep`, firewalls, WAFs and log filters.
 
 [Browse the lists](#-the-lists) · [Download](#-download) · [Use it](#-use-it) · [JavaScript](#-javascript--typescript) · [Contribute](#-join-the-bot-hunters) · [Sponsor](#-sponsors)
 
-⭐ **Star this repo** to follow new bots &nbsp;·&nbsp; 🕵️ **[Spotted a new bot?](https://github.com/user-agents-txt/user.agents.txt/issues/new?template=new-bot.yml)** &nbsp;·&nbsp; 💖 **[Sponsor the project](#-sponsors)**
+⭐ **Star this repo** to follow new bots &nbsp;·&nbsp; 🕵️ **[Spotted a new bot?](https://github.com/user-agents-txt/user-agents.txt/issues/new?template=new-bot.yml)** &nbsp;·&nbsp; 💖 **[Sponsor the project](#-sponsors)**
 
 </div>
 
@@ -32,7 +32,7 @@ One pattern per line. Ready for `grep`, firewalls, WAFs and log filters.
 user-agents.txt is a free, open collection of bot user-agent lists, sorted by what each bot does: AI crawlers, search engines, SEO tools, uptime monitors, link preview fetchers, feed readers, web archivers and HTTP clients. Every list is a plain text file with one pattern per line, plus the same data as JSON, so you can drop it straight into `grep`, a firewall, a WAF, a log pipeline or your own code. It is public domain and comes with a tiny npm package that has no dependencies.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/user-agents-txt/user.agents.txt/main/assets/screenshot-cli.png" alt="Terminal: listing the categories, checking user-agents and counting bot traffic in an access log" width="820">
+  <img src="https://raw.githubusercontent.com/user-agents-txt/user-agents.txt/main/assets/screenshot-cli.png" alt="Terminal: listing the categories, checking user-agents and counting bot traffic in an access log" width="820">
 </p>
 
 ## Why user-agents.txt?
@@ -76,7 +76,7 @@ The `ai-bots.txt` list is generated from [AI Bots DB](https://github.com/ai-bots
 
 ```sh
 # Latest from GitHub
-curl -fsSL https://raw.githubusercontent.com/user-agents-txt/user.agents.txt/main/lists/all-bots.txt -o all-bots.txt
+curl -fsSL https://raw.githubusercontent.com/user-agents-txt/user-agents.txt/main/lists/all-bots.txt -o all-bots.txt
 
 # From the npm CDN (latest release)
 curl -fsSL https://cdn.jsdelivr.net/npm/user-agents.txt/lists/ai-bots.txt -o ai-bots.txt
@@ -170,7 +170,7 @@ New bots appear all the time, and no single person can track them all. If you ru
 
 | You have… | Do this | Time |
 |---|---|---|
-| A strange bot in your logs | [Report it](https://github.com/user-agents-txt/user.agents.txt/issues/new?template=new-bot.yml) (just paste the log line) | 1 min |
+| A strange bot in your logs | [Report it](https://github.com/user-agents-txt/user-agents.txt/issues/new?template=new-bot.yml) (just paste the log line) | 1 min |
 | A bot you know well | Add one line to the right file in [`sources/`](sources) | 5 min |
 | An AI crawler | Add it to [AI Bots DB](https://github.com/ai-bots-db/ai-bots-db); it flows into `ai-bots.txt` automatically | 10 min |
 | Coding skills | Add a package for your language (Python, Go, PHP, Rust…) | a few hours |
@@ -181,8 +181,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
 
 Thanks to everyone who makes user-agents.txt better:
 
-<a href="https://github.com/user-agents-txt/user.agents.txt/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=user-agents-txt/user.agents.txt" alt="Contributors" />
+<a href="https://github.com/user-agents-txt/user-agents.txt/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=user-agents-txt/user-agents.txt" alt="Contributors" />
 </a>
 
 ## 💖 Sponsors
@@ -203,10 +203,10 @@ user-agents.txt is free and always will be. It's part of the [AI Bots DB](https:
 
 Using user-agents.txt in your project? Add the badge:
 
-[![Bot lists by user-agents.txt](https://img.shields.io/badge/bot%20lists-user--agents.txt-059669)](https://github.com/user-agents-txt/user.agents.txt)
+[![Bot lists by user-agents.txt](https://img.shields.io/badge/bot%20lists-user--agents.txt-059669)](https://github.com/user-agents-txt/user-agents.txt)
 
 ```md
-[![Bot lists by user-agents.txt](https://img.shields.io/badge/bot%20lists-user--agents.txt-059669)](https://github.com/user-agents-txt/user.agents.txt)
+[![Bot lists by user-agents.txt](https://img.shields.io/badge/bot%20lists-user--agents.txt-059669)](https://github.com/user-agents-txt/user-agents.txt)
 ```
 
 ## Acknowledgements

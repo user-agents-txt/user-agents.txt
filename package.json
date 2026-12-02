@@ -16,11 +16,11 @@
     "firewall",
     "log-analysis"
   ],
-  "homepage": "https://github.com/user-agents-txt/user.agents.txt#readme",
-  "bugs": "https://github.com/user-agents-txt/user.agents.txt/issues",
+  "homepage": "https://github.com/user-agents-txt/user-agents.txt#readme",
+  "bugs": "https://github.com/user-agents-txt/user-agents.txt/issues",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/user-agents-txt/user.agents.txt.git"
+    "url": "git+https://github.com/user-agents-txt/user-agents.txt.git"
   },
   "license": "MIT",
   "type": "module",
