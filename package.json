@@ -1,6 +1,6 @@
 {
   "name": "user-agents.txt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plain-text lists of bot user-agents: AI bots, search engines, SEO tools, monitoring, link previews, feed readers, archivers and HTTP clients. One pattern per line.",
   "keywords": [
     "user-agent",
