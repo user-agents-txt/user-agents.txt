@@ -1,0 +1,23 @@
+# HTTP clients, scraping libraries and headless browsers: scripts and tools rather than named crawlers.
+# Real people use some of these (for example curl), so block them with care.
+# Format: <user-agent pattern>  # <name> · <project>
+
+curl/                  # curl · curl
+Wget/                  # GNU Wget · GNU
+python-requests        # Requests (Python) · PSF
+Python-urllib          # urllib (Python) · Python
+python-httpx           # HTTPX (Python) · Encode
+aiohttp                # aiohttp (Python) · aio-libs
+Scrapy                 # Scrapy (Python) · Zyte
+Go-http-client         # net/http (Go) · Go
+axios/                 # Axios (JavaScript) · Axios
+node-fetch             # node-fetch (JavaScript) · node-fetch
+undici                 # undici (Node.js) · Node.js
+okhttp                 # OkHttp (Java/Kotlin) · Square
+Apache-HttpClient      # HttpClient (Java) · Apache
+Java/                  # Java HttpURLConnection · Java
+libwww-perl            # libwww-perl (Perl) · Perl
+GuzzleHttp             # Guzzle (PHP) · Guzzle
+PostmanRuntime         # Postman · Postman
+HeadlessChrome         # Headless Chrome (Puppeteer, Playwright) · Google
+PhantomJS              # PhantomJS headless browser · PhantomJS

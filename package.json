@@ -1,0 +1,68 @@
+{
+  "name": "user-agents.txt",
+  "version": "1.0.0",
+  "description": "Plain-text lists of bot user-agents: AI bots, search engines, SEO tools, monitoring, link previews, feed readers, archivers and HTTP clients. One pattern per line.",
+  "keywords": [
+    "user-agent",
+    "user-agents",
+    "bot-detection",
+    "crawler",
+    "crawler-detection",
+    "isbot",
+    "ai-bots",
+    "seo-bots",
+    "robots-txt",
+    "waf",
+    "firewall",
+    "log-analysis"
+  ],
+  "homepage": "https://github.com/user-agents-txt/user.agents.txt#readme",
+  "bugs": "https://github.com/user-agents-txt/user.agents.txt/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/user-agents-txt/user.agents.txt.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./src/index.d.ts",
+        "default": "./src/index.js"
+      },
+      "require": {
+        "types": "./src/index.d.cts",
+        "default": "./src/index.cjs"
+      }
+    },
+    "./lists/*": "./lists/*",
+    "./package.json": "./package.json"
+  },
+  "main": "./src/index.cjs",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "user-agents.txt": "src/cli.js",
+    "user-agents-txt": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "lists",
+    "README.md",
+    "LICENSE",
+    "LICENSE-DATA"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:check": "node scripts/build.mjs --check",
+    "test": "node --test test/index.test.js test/cjs.test.cjs",
+    "ci": "npm run build:check && npm test"
+  },
+  "devDependencies": {
+    "ai-bots-db": "^1.1.0"
+  },
+  "module": "./src/index.js"
+}

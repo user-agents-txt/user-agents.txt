@@ -1,0 +1,13 @@
+# RSS and Atom feed readers.
+# Format: <user-agent pattern>  # <name> · <operator>
+
+Feedly                 # Feedly · Feedly
+Inoreader              # Inoreader · Inoreader
+NewsBlur               # NewsBlur · NewsBlur
+Feedbin                # Feedbin · Feedbin
+theoldreader           # The Old Reader · The Old Reader
+FreshRSS               # FreshRSS (self-hosted) · FreshRSS
+Tiny Tiny RSS          # Tiny Tiny RSS (self-hosted) · Tiny Tiny RSS
+NetNewsWire            # NetNewsWire · NetNewsWire
+Miniflux               # Miniflux (self-hosted) · Miniflux
+Feedspot               # Feedspot · Feedspot

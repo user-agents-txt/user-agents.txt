@@ -1,0 +1,1622 @@
+[
+  {
+    "pattern": "AddSearchBot",
+    "name": "AddSearchBot",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "AgentDataBot",
+    "name": "AgentDataBot",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "AgentTimes",
+    "name": "AgentTimes",
+    "operator": "The Agent Times",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "AGI Agent",
+    "name": "AGI Agent",
+    "operator": "AGI, Inc",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "AI2Bot",
+    "name": "AI2Bot",
+    "operator": "Allen Institute for AI (Ai2)",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "AI2Bot-DeepResearchEval",
+    "name": "AI2Bot-DeepResearchEval",
+    "operator": "Allen Institute for AI (Ai2)",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Ai2Bot-Dolma",
+    "name": "Ai2Bot-Dolma",
+    "operator": "Allen Institute for AI (Ai2)",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "aiHitBot",
+    "name": "aiHitBot",
+    "operator": "aiHit",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "AIWebIndex",
+    "name": "AIWebIndex",
+    "operator": "Lyrenth",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "amazon-kendra",
+    "name": "amazon-kendra",
+    "operator": "Amazon",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "amazon-QBusiness",
+    "name": "amazon-QBusiness",
+    "operator": "Amazon",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Amazonbot",
+    "name": "Amazonbot",
+    "operator": "Amazon",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "AmazonBuyForMe",
+    "name": "AmazonBuyForMe",
+    "operator": "Amazon",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Amzn-SearchBot",
+    "name": "Amzn-SearchBot",
+    "operator": "Amazon",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Amzn-User",
+    "name": "Amzn-User",
+    "operator": "Amazon",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Andibot",
+    "name": "Andibot",
+    "operator": "Andi",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Anomura",
+    "name": "Anomura",
+    "operator": "Direqt",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ApifyBot",
+    "name": "ApifyBot",
+    "operator": "Apify",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ApifyWebsiteContentCrawler",
+    "name": "ApifyWebsiteContentCrawler",
+    "operator": "Apify",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Applebot",
+    "name": "Applebot",
+    "operator": "Apple",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Aranet-SearchBot",
+    "name": "Aranet-SearchBot",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "atlassian-bot",
+    "name": "atlassian-bot",
+    "operator": "Atlassian",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Awario",
+    "name": "Awario",
+    "operator": "Awario",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "AzureAI-SearchBot",
+    "name": "AzureAI-SearchBot",
+    "operator": "Microsoft",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "bedrockbot",
+    "name": "bedrockbot",
+    "operator": "Amazon",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "bigsur.ai",
+    "name": "bigsur.ai",
+    "operator": "Big Sur AI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "BixelBot",
+    "name": "BixelBot",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Bravebot",
+    "name": "Bravebot",
+    "operator": "Brave",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Brightbot",
+    "name": "Brightbot",
+    "operator": "Bright Data",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "BuddyBot",
+    "name": "BuddyBot",
+    "operator": "BuddyBotLearning",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Bytespider",
+    "name": "Bytespider",
+    "operator": "ByteDance",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "CartAI Agentic Commerce",
+    "name": "CartAI Agentic Commerce",
+    "operator": "CartAI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "CCBot",
+    "name": "CCBot",
+    "operator": "Common Crawl Foundation",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Channel3Bot",
+    "name": "Channel3Bot",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ChatGLM-Spider",
+    "name": "ChatGLM-Spider",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ChatGPT-User",
+    "name": "ChatGPT-User",
+    "operator": "OpenAI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Claude-Agent",
+    "name": "Claude-Agent",
+    "operator": "Anthropic",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Claude-Code",
+    "name": "Claude-Code",
+    "operator": "Anthropic",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Claude-SearchBot",
+    "name": "Claude-SearchBot",
+    "operator": "Anthropic",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Claude-User",
+    "name": "Claude-User",
+    "operator": "Anthropic",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ClaudeBot",
+    "name": "ClaudeBot",
+    "operator": "Anthropic",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "CledaraBot",
+    "name": "CledaraBot",
+    "operator": "Cledara",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Cloudflare-AutoRAG",
+    "name": "Cloudflare-AutoRAG",
+    "operator": "Cloudflare",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "CloudflareBrowserRenderingCrawler",
+    "name": "CloudflareBrowserRenderingCrawler",
+    "operator": "Cloudflare",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "cohere-ai",
+    "name": "cohere-ai",
+    "operator": "Cohere",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "cohere-training-data-crawler",
+    "name": "cohere-training-data-crawler",
+    "operator": "Cohere",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Cotoyogi",
+    "name": "Cotoyogi",
+    "operator": "ROIS",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "CragCrawler",
+    "name": "CragCrawler",
+    "operator": "CragSoftware",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Crawlspace",
+    "name": "Crawlspace",
+    "operator": "Crawlspace",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Datenbank Crawler",
+    "name": "Datenbank Crawler",
+    "operator": "Datenbank",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "DeepSeekBot",
+    "name": "DeepSeekBot",
+    "operator": "DeepSeek",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Diffbot",
+    "name": "Diffbot",
+    "operator": "Diffbot",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Diffbot-User",
+    "name": "Diffbot-User",
+    "operator": "Diffbot",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "DoubaoBot",
+    "name": "DoubaoBot",
+    "operator": "ByteDance",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "DuckAssistBot",
+    "name": "DuckAssistBot",
+    "operator": "DuckDuckGo",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "EchoboxBot",
+    "name": "EchoboxBot",
+    "operator": "Echobox",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ElevenlabsBot",
+    "name": "ElevenlabsBot",
+    "operator": "ElevenLabs",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ElevenlabsCrawler",
+    "name": "ElevenlabsCrawler",
+    "operator": "ElevenLabs",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ERNIEBot",
+    "name": "ERNIEBot",
+    "operator": "Baidu",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ExaBot",
+    "name": "ExaBot",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ExaSearchBot",
+    "name": "ExaSearchBot",
+    "operator": "Exa",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ExaUser",
+    "name": "ExaUser",
+    "operator": "Exa",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Factset_spyderbot",
+    "name": "Factset_spyderbot",
+    "operator": "Factset",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "FirecrawlAgent",
+    "name": "FirecrawlAgent",
+    "operator": "Firecrawl",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "FriendlyCrawler",
+    "name": "FriendlyCrawler",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "GeistHaus-PageFetcher",
+    "name": "GeistHaus-PageFetcher",
+    "operator": "GeistHaus",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Gemini-Deep-Research",
+    "name": "Gemini-Deep-Research",
+    "operator": "Google",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "GeneralRetrievalBot",
+    "name": "GeneralRetrievalBot",
+    "operator": "AxionOrbital Space Inc.",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Google-Agent",
+    "name": "Google-Agent",
+    "operator": "Google",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Google-CloudVertexBot",
+    "name": "Google-CloudVertexBot",
+    "operator": "Google",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Google-Firebase",
+    "name": "Google-Firebase",
+    "operator": "Google",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Google-Gemini-CLI",
+    "name": "Google-Gemini-CLI",
+    "operator": "Google",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Google-GeminiNotebook",
+    "name": "Google-GeminiNotebook",
+    "operator": "Google",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Google-NotebookLM",
+    "name": "Google-NotebookLM",
+    "operator": "Google",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "GoogleAgent-Mariner",
+    "name": "GoogleAgent-Mariner",
+    "operator": "Google",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "GoogleAgent-URLContext",
+    "name": "GoogleAgent-URLContext",
+    "operator": "Google",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "GoogleOther",
+    "name": "GoogleOther",
+    "operator": "Google",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "GoogleOther-Image",
+    "name": "GoogleOther-Image",
+    "operator": "Google",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "GoogleOther-Video",
+    "name": "GoogleOther-Video",
+    "operator": "Google",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "GPTBot",
+    "name": "GPTBot",
+    "operator": "OpenAI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "GrokAppAndroid",
+    "name": "GrokAppAndroid",
+    "operator": "xAI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "GrokBot",
+    "name": "GrokBot",
+    "operator": "xAI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Haiku-SearchBot",
+    "name": "Haiku-SearchBot",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "HarkBot",
+    "name": "HarkBot",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "HatchFeed",
+    "name": "HatchFeed",
+    "operator": "Meta",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "HenkBot",
+    "name": "HenkBot",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Hunyuan",
+    "name": "Hunyuan",
+    "operator": "Tencent",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "iAskBot",
+    "name": "iAskBot",
+    "operator": "iAsk",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "iaskspider",
+    "name": "iaskspider",
+    "operator": "iAsk",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ICC-Crawler",
+    "name": "ICC-Crawler",
+    "operator": "NICT",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ImagesiftBot",
+    "name": "ImagesiftBot",
+    "operator": "ImageSift",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "imageSpider",
+    "name": "imageSpider",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "img2dataset",
+    "name": "img2dataset",
+    "operator": "img2dataset",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ISSCyberRiskCrawler",
+    "name": "ISSCyberRiskCrawler",
+    "operator": "ISS-Corporate",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "kagi-fetcher",
+    "name": "kagi-fetcher",
+    "operator": "Kagi",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Kangaroo Bot",
+    "name": "Kangaroo Bot",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "KeenableBot",
+    "name": "KeenableBot",
+    "operator": "Keenable",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Kimi-Agent",
+    "name": "Kimi-Agent",
+    "operator": "Moonshot AI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Kimi-SearchBot",
+    "name": "Kimi-SearchBot",
+    "operator": "Moonshot AI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Kimi-User",
+    "name": "Kimi-User",
+    "operator": "Moonshot AI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "KimiBot",
+    "name": "KimiBot",
+    "operator": "Moonshot AI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "KlaviyoAIBot",
+    "name": "KlaviyoAIBot",
+    "operator": "Klaviyo",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "KunatoCrawler",
+    "name": "KunatoCrawler",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "laion-huggingface-processor",
+    "name": "laion-huggingface-processor",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "LAIONDownloader",
+    "name": "LAIONDownloader",
+    "operator": "LAION",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Liner-User",
+    "name": "Liner-User",
+    "operator": "Liner",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "LinerBot",
+    "name": "LinerBot",
+    "operator": "Liner",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Linguee Bot",
+    "name": "Linguee Bot",
+    "operator": "Linguee",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "LinkupBot",
+    "name": "LinkupBot",
+    "operator": "Linkup",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Manus-User",
+    "name": "Manus-User",
+    "operator": "Manus",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Meta-ExternalAgent",
+    "name": "Meta-ExternalAgent",
+    "operator": "Meta",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Meta-ExternalFetcher",
+    "name": "Meta-ExternalFetcher",
+    "operator": "Meta",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Meta-WebIndexer",
+    "name": "Meta-WebIndexer",
+    "operator": "Meta",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "MiniMaxAgent",
+    "name": "MiniMaxAgent",
+    "operator": "MiniMax",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "MistralAI-Index",
+    "name": "MistralAI-Index",
+    "operator": "Mistral AI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "MistralAI-Training",
+    "name": "MistralAI-Training",
+    "operator": "Mistral AI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "MistralAI-User",
+    "name": "MistralAI-User",
+    "operator": "Mistral AI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "MoonshotBot",
+    "name": "MoonshotBot",
+    "operator": "Moonshot AI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Mozilla-Tabstack",
+    "name": "Mozilla-Tabstack",
+    "operator": "Mozilla",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "MyCentralAIScraperBot",
+    "name": "MyCentralAIScraperBot",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "NagetBot",
+    "name": "NagetBot",
+    "operator": "Naget Inc",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "netEstate Imprint Crawler",
+    "name": "netEstate Imprint Crawler",
+    "operator": "netEstate",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "newsai",
+    "name": "newsai",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "NotebookLM",
+    "name": "NotebookLM",
+    "operator": "Google",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "NovaAct",
+    "name": "NovaAct",
+    "operator": "Amazon",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "OAI-AdsBot",
+    "name": "OAI-AdsBot",
+    "operator": "OpenAI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "OAI-SearchBot",
+    "name": "OAI-SearchBot",
+    "operator": "OpenAI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "omgili",
+    "name": "omgili",
+    "operator": "Webz.io",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "PanguBot",
+    "name": "PanguBot",
+    "operator": "Huawei",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Panscient",
+    "name": "Panscient",
+    "operator": "Panscient",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Payhawk Invoice Fetching Agent",
+    "name": "Payhawk Invoice Fetching Agent",
+    "operator": "Payhawk",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Perplexity-User",
+    "name": "Perplexity-User",
+    "operator": "Perplexity",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "PerplexityBot",
+    "name": "PerplexityBot",
+    "operator": "Perplexity",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "PetalBot",
+    "name": "PetalBot",
+    "operator": "Huawei",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "PhindBot",
+    "name": "PhindBot",
+    "operator": "Phind",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Poggio-Citations",
+    "name": "Poggio-Citations",
+    "operator": "Poggio",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Poseidon Research Crawler",
+    "name": "Poseidon Research Crawler",
+    "operator": "Poseidon Research",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "qodercli",
+    "name": "qodercli",
+    "operator": "Qoder",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "QualifiedBot",
+    "name": "QualifiedBot",
+    "operator": "Qualified",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Querit-SearchBot",
+    "name": "Querit-SearchBot",
+    "operator": "Querit",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "QueritBot",
+    "name": "QueritBot",
+    "operator": "Querit",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "QuillBot",
+    "name": "QuillBot",
+    "operator": "QuillBot",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "QwenBot",
+    "name": "QwenBot",
+    "operator": "Alibaba",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Reflectionbot",
+    "name": "Reflectionbot",
+    "operator": "Reflection",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "SBIntuitionsBot",
+    "name": "SBIntuitionsBot",
+    "operator": "SB Intuitions",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ScryBot",
+    "name": "ScryBot",
+    "operator": "Scry",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "SemrushBot-OCOB",
+    "name": "SemrushBot-OCOB",
+    "operator": "Semrush",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "SemrushBot-SWA",
+    "name": "SemrushBot-SWA",
+    "operator": "Semrush",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Shap-User",
+    "name": "Shap-User",
+    "operator": "Parallel",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ShapBot",
+    "name": "ShapBot",
+    "operator": "Parallel",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Sidetrade indexer bot",
+    "name": "Sidetrade indexer bot",
+    "operator": "Sidetrade",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "TavilyBot",
+    "name": "TavilyBot",
+    "operator": "Tavily",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "TerraCotta",
+    "name": "TerraCotta",
+    "operator": "Ceramic AI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Thinkbot",
+    "name": "Thinkbot",
+    "operator": "Thinkbot",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "TikTokSpider",
+    "name": "TikTokSpider",
+    "operator": "ByteDance",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "Timpibot",
+    "name": "Timpibot",
+    "operator": "Timpi",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "TongyiBot",
+    "name": "TongyiBot",
+    "operator": "Alibaba",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "TwinAgent",
+    "name": "TwinAgent",
+    "operator": "Twin",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "VelenPublicWebCrawler",
+    "name": "VelenPublicWebCrawler",
+    "operator": "Velen",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "WARDBot",
+    "name": "WARDBot",
+    "operator": "WEBSPARK",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "wpbot",
+    "name": "wpbot",
+    "operator": "QuantumCloud",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "WRTNBot",
+    "name": "WRTNBot",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "xAI-Grok",
+    "name": "xAI-Grok",
+    "operator": "xAI",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "YandexAdditionalBot",
+    "name": "YandexAdditionalBot",
+    "operator": "Yandex",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "YiBot",
+    "name": "YiBot",
+    "operator": "01.ai",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "YiyanBot",
+    "name": "YiyanBot",
+    "operator": "Baidu",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "YouBot",
+    "name": "YouBot",
+    "operator": "You.com",
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "ZanistaBot",
+    "name": "ZanistaBot",
+    "operator": null,
+    "category": "ai-bots"
+  },
+  {
+    "pattern": "360Spider",
+    "name": "360 Search",
+    "operator": "Qihoo 360",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "adidxbot",
+    "name": "Bing Ads crawler",
+    "operator": "Microsoft",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "AdsBot-Google",
+    "name": "Ads landing page checks",
+    "operator": "Google",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "APIs-Google",
+    "name": "Push notification delivery",
+    "operator": "Google",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "Baiduspider",
+    "name": "Baiduspider",
+    "operator": "Baidu",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "bingbot",
+    "name": "Bingbot",
+    "operator": "Microsoft",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "BingPreview",
+    "name": "Bing page previews",
+    "operator": "Microsoft",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "coccocbot",
+    "name": "Coc Coc crawler",
+    "operator": "Coc Coc",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "Daumoa",
+    "name": "Daum crawler",
+    "operator": "Kakao",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "DuckDuckBot",
+    "name": "DuckDuckBot",
+    "operator": "DuckDuckGo",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "DuckDuckGo-Favicons-Bot",
+    "name": "Favicon fetcher",
+    "operator": "DuckDuckGo",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "FeedFetcher-Google",
+    "name": "Feed fetcher",
+    "operator": "Google",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "Google-InspectionTool",
+    "name": "Search Console URL inspection",
+    "operator": "Google",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "Googlebot",
+    "name": "Googlebot",
+    "operator": "Google",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "Mediapartners-Google",
+    "name": "AdSense crawler",
+    "operator": "Google",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "MojeekBot",
+    "name": "MojeekBot",
+    "operator": "Mojeek",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "msnbot",
+    "name": "Legacy Bing crawler",
+    "operator": "Microsoft",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "Qwantbot",
+    "name": "Qwantbot",
+    "operator": "Qwant",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "SeznamBot",
+    "name": "SeznamBot",
+    "operator": "Seznam.cz",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "Slurp",
+    "name": "Yahoo Slurp",
+    "operator": "Yahoo",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "Sogou",
+    "name": "Sogou spider",
+    "operator": "Sogou",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "Storebot-Google",
+    "name": "Google Shopping crawler",
+    "operator": "Google",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "YandexBot",
+    "name": "YandexBot",
+    "operator": "Yandex",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "YandexImages",
+    "name": "Yandex image crawler",
+    "operator": "Yandex",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "YandexMobileBot",
+    "name": "Yandex mobile crawler",
+    "operator": "Yandex",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "Yeti/",
+    "name": "Naver Yeti",
+    "operator": "Naver",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "YisouSpider",
+    "name": "Yisou (Shenma) spider",
+    "operator": "Alibaba",
+    "category": "search-engines"
+  },
+  {
+    "pattern": "AhrefsBot",
+    "name": "AhrefsBot",
+    "operator": "Ahrefs",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "AhrefsSiteAudit",
+    "name": "Site Audit",
+    "operator": "Ahrefs",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "Barkrowler",
+    "name": "Barkrowler",
+    "operator": "Babbar",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "BLEXBot",
+    "name": "BLEXBot",
+    "operator": "WebMeUp",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "DataForSeoBot",
+    "name": "DataForSeoBot",
+    "operator": "DataForSEO",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "DotBot",
+    "name": "DotBot",
+    "operator": "Moz",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "MJ12bot",
+    "name": "Majestic crawler",
+    "operator": "Majestic",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "rogerbot",
+    "name": "Moz site crawler",
+    "operator": "Moz",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "Screaming Frog SEO Spider",
+    "name": "SEO Spider",
+    "operator": "Screaming Frog",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "SemrushBot",
+    "name": "SemrushBot",
+    "operator": "Semrush",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "SeobilityBot",
+    "name": "Seobility crawler",
+    "operator": "Seobility",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "SEOkicks",
+    "name": "SEOkicks crawler",
+    "operator": "SEOkicks",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "SerpstatBot",
+    "name": "SerpstatBot",
+    "operator": "Serpstat",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "SiteAuditBot",
+    "name": "Site audit crawler",
+    "operator": "Semrush",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "Sitebulb",
+    "name": "Sitebulb crawler",
+    "operator": "Sitebulb",
+    "category": "seo-tools"
+  },
+  {
+    "pattern": "Chrome-Lighthouse",
+    "name": "Lighthouse and PageSpeed Insights",
+    "operator": "Google",
+    "category": "monitoring"
+  },
+  {
+    "pattern": "DatadogSynthetics",
+    "name": "Synthetic tests",
+    "operator": "Datadog",
+    "category": "monitoring"
+  },
+  {
+    "pattern": "GTmetrix",
+    "name": "GTmetrix",
+    "operator": "GTmetrix",
+    "category": "monitoring"
+  },
+  {
+    "pattern": "HetrixTools",
+    "name": "HetrixTools",
+    "operator": "HetrixTools",
+    "category": "monitoring"
+  },
+  {
+    "pattern": "NewRelicPinger",
+    "name": "Synthetic pings",
+    "operator": "New Relic",
+    "category": "monitoring"
+  },
+  {
+    "pattern": "Pingdom.com_bot",
+    "name": "Pingdom",
+    "operator": "SolarWinds",
+    "category": "monitoring"
+  },
+  {
+    "pattern": "Site24x7",
+    "name": "Site24x7",
+    "operator": "Zoho",
+    "category": "monitoring"
+  },
+  {
+    "pattern": "StatusCake",
+    "name": "StatusCake",
+    "operator": "StatusCake",
+    "category": "monitoring"
+  },
+  {
+    "pattern": "updown.io",
+    "name": "updown.io",
+    "operator": "updown.io",
+    "category": "monitoring"
+  },
+  {
+    "pattern": "Uptime-Kuma",
+    "name": "Uptime Kuma (self-hosted)",
+    "operator": "Uptime Kuma",
+    "category": "monitoring"
+  },
+  {
+    "pattern": "UptimeRobot",
+    "name": "UptimeRobot",
+    "operator": "UptimeRobot",
+    "category": "monitoring"
+  },
+  {
+    "pattern": "bitlybot",
+    "name": "Link checks",
+    "operator": "Bitly",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "Discordbot",
+    "name": "Link embeds",
+    "operator": "Discord",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "Embedly",
+    "name": "Embed service",
+    "operator": "Embedly",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "facebookexternalhit",
+    "name": "Link previews",
+    "operator": "Meta",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "Facebot",
+    "name": "Facebook crawler",
+    "operator": "Meta",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "Iframely",
+    "name": "Embed service",
+    "operator": "Iframely",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "LinkedInBot",
+    "name": "Link previews",
+    "operator": "LinkedIn",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "Mastodon/",
+    "name": "Link previews from Mastodon servers",
+    "operator": "Mastodon",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "Pinterestbot",
+    "name": "Pinterest crawler",
+    "operator": "Pinterest",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "redditbot",
+    "name": "Link previews",
+    "operator": "Reddit",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "SkypeUriPreview",
+    "name": "Link previews",
+    "operator": "Microsoft",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "Slackbot",
+    "name": "Link expansion",
+    "operator": "Slack",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "TelegramBot",
+    "name": "Link previews",
+    "operator": "Telegram",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "Twitterbot",
+    "name": "Link cards",
+    "operator": "X",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "vkShare",
+    "name": "Link previews",
+    "operator": "VK",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "WhatsApp",
+    "name": "Link previews",
+    "operator": "Meta",
+    "category": "social-previews"
+  },
+  {
+    "pattern": "Feedbin",
+    "name": "Feedbin",
+    "operator": "Feedbin",
+    "category": "feed-readers"
+  },
+  {
+    "pattern": "Feedly",
+    "name": "Feedly",
+    "operator": "Feedly",
+    "category": "feed-readers"
+  },
+  {
+    "pattern": "Feedspot",
+    "name": "Feedspot",
+    "operator": "Feedspot",
+    "category": "feed-readers"
+  },
+  {
+    "pattern": "FreshRSS",
+    "name": "FreshRSS (self-hosted)",
+    "operator": "FreshRSS",
+    "category": "feed-readers"
+  },
+  {
+    "pattern": "Inoreader",
+    "name": "Inoreader",
+    "operator": "Inoreader",
+    "category": "feed-readers"
+  },
+  {
+    "pattern": "Miniflux",
+    "name": "Miniflux (self-hosted)",
+    "operator": "Miniflux",
+    "category": "feed-readers"
+  },
+  {
+    "pattern": "NetNewsWire",
+    "name": "NetNewsWire",
+    "operator": "NetNewsWire",
+    "category": "feed-readers"
+  },
+  {
+    "pattern": "NewsBlur",
+    "name": "NewsBlur",
+    "operator": "NewsBlur",
+    "category": "feed-readers"
+  },
+  {
+    "pattern": "theoldreader",
+    "name": "The Old Reader",
+    "operator": "The Old Reader",
+    "category": "feed-readers"
+  },
+  {
+    "pattern": "Tiny Tiny RSS",
+    "name": "Tiny Tiny RSS (self-hosted)",
+    "operator": "Tiny Tiny RSS",
+    "category": "feed-readers"
+  },
+  {
+    "pattern": "archive.org_bot",
+    "name": "Wayback Machine crawler",
+    "operator": "Internet Archive",
+    "category": "archivers"
+  },
+  {
+    "pattern": "ArchiveBot",
+    "name": "ArchiveBot",
+    "operator": "ArchiveTeam",
+    "category": "archivers"
+  },
+  {
+    "pattern": "heritrix",
+    "name": "Heritrix archival crawler",
+    "operator": "Internet Archive (open source)",
+    "category": "archivers"
+  },
+  {
+    "pattern": "ia_archiver",
+    "name": "Alexa / Internet Archive crawler",
+    "operator": "Internet Archive",
+    "category": "archivers"
+  },
+  {
+    "pattern": "aiohttp",
+    "name": "aiohttp (Python)",
+    "operator": "aio-libs",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "Apache-HttpClient",
+    "name": "HttpClient (Java)",
+    "operator": "Apache",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "axios/",
+    "name": "Axios (JavaScript)",
+    "operator": "Axios",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "curl/",
+    "name": "curl",
+    "operator": "curl",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "Go-http-client",
+    "name": "net/http (Go)",
+    "operator": "Go",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "GuzzleHttp",
+    "name": "Guzzle (PHP)",
+    "operator": "Guzzle",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "HeadlessChrome",
+    "name": "Headless Chrome (Puppeteer, Playwright)",
+    "operator": "Google",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "Java/",
+    "name": "Java HttpURLConnection",
+    "operator": "Java",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "libwww-perl",
+    "name": "libwww-perl (Perl)",
+    "operator": "Perl",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "node-fetch",
+    "name": "node-fetch (JavaScript)",
+    "operator": "node-fetch",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "okhttp",
+    "name": "OkHttp (Java/Kotlin)",
+    "operator": "Square",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "PhantomJS",
+    "name": "PhantomJS headless browser",
+    "operator": "PhantomJS",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "PostmanRuntime",
+    "name": "Postman",
+    "operator": "Postman",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "python-httpx",
+    "name": "HTTPX (Python)",
+    "operator": "Encode",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "python-requests",
+    "name": "Requests (Python)",
+    "operator": "PSF",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "Python-urllib",
+    "name": "urllib (Python)",
+    "operator": "Python",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "Scrapy",
+    "name": "Scrapy (Python)",
+    "operator": "Zyte",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "undici",
+    "name": "undici (Node.js)",
+    "operator": "Node.js",
+    "category": "http-clients"
+  },
+  {
+    "pattern": "Wget/",
+    "name": "GNU Wget",
+    "operator": "GNU",
+    "category": "http-clients"
+  }
+]

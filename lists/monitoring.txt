@@ -1,0 +1,11 @@
+Chrome-Lighthouse
+DatadogSynthetics
+GTmetrix
+HetrixTools
+NewRelicPinger
+Pingdom.com_bot
+Site24x7
+StatusCake
+updown.io
+Uptime-Kuma
+UptimeRobot

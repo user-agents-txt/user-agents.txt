@@ -1,0 +1,19 @@
+# Link preview fetchers: build the card shown when a link is shared in a chat or social app.
+# Format: <user-agent pattern>  # <name> · <operator>
+
+facebookexternalhit    # Link previews · Meta
+Facebot                # Facebook crawler · Meta
+Twitterbot             # Link cards · X
+LinkedInBot            # Link previews · LinkedIn
+Slackbot               # Link expansion · Slack
+Discordbot             # Link embeds · Discord
+TelegramBot            # Link previews · Telegram
+WhatsApp               # Link previews · Meta
+SkypeUriPreview        # Link previews · Microsoft
+Pinterestbot           # Pinterest crawler · Pinterest
+redditbot              # Link previews · Reddit
+Embedly                # Embed service · Embedly
+Iframely               # Embed service · Iframely
+vkShare                # Link previews · VK
+Mastodon/              # Link previews from Mastodon servers · Mastodon
+bitlybot               # Link checks · Bitly

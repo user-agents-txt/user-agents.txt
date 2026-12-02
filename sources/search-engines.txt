@@ -1,0 +1,31 @@
+# Search engine crawlers: index pages for traditional web search.
+# Format: <user-agent pattern>  # <name> · <operator>
+# Patterns are case-insensitive substrings. AI crawlers live in the ai-bots list (generated from AI Bots DB).
+
+Googlebot              # Googlebot · Google
+Google-InspectionTool  # Search Console URL inspection · Google
+Storebot-Google        # Google Shopping crawler · Google
+AdsBot-Google          # Ads landing page checks · Google
+Mediapartners-Google   # AdSense crawler · Google
+APIs-Google            # Push notification delivery · Google
+FeedFetcher-Google     # Feed fetcher · Google
+bingbot                # Bingbot · Microsoft
+BingPreview            # Bing page previews · Microsoft
+msnbot                 # Legacy Bing crawler · Microsoft
+adidxbot               # Bing Ads crawler · Microsoft
+Slurp                  # Yahoo Slurp · Yahoo
+DuckDuckBot            # DuckDuckBot · DuckDuckGo
+DuckDuckGo-Favicons-Bot # Favicon fetcher · DuckDuckGo
+Baiduspider            # Baiduspider · Baidu
+YandexBot              # YandexBot · Yandex
+YandexImages           # Yandex image crawler · Yandex
+YandexMobileBot        # Yandex mobile crawler · Yandex
+Sogou                  # Sogou spider · Sogou
+360Spider              # 360 Search · Qihoo 360
+SeznamBot              # SeznamBot · Seznam.cz
+Qwantbot               # Qwantbot · Qwant
+coccocbot              # Coc Coc crawler · Coc Coc
+MojeekBot              # MojeekBot · Mojeek
+Yeti/                  # Naver Yeti · Naver
+Daumoa                 # Daum crawler · Kakao
+YisouSpider            # Yisou (Shenma) spider · Alibaba

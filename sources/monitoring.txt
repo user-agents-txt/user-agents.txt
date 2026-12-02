@@ -1,0 +1,14 @@
+# Uptime, performance and synthetic monitoring.
+# Format: <user-agent pattern>  # <name> · <operator>
+
+UptimeRobot            # UptimeRobot · UptimeRobot
+Pingdom.com_bot        # Pingdom · SolarWinds
+StatusCake             # StatusCake · StatusCake
+Site24x7               # Site24x7 · Zoho
+DatadogSynthetics      # Synthetic tests · Datadog
+NewRelicPinger         # Synthetic pings · New Relic
+GTmetrix               # GTmetrix · GTmetrix
+Chrome-Lighthouse      # Lighthouse and PageSpeed Insights · Google
+Uptime-Kuma            # Uptime Kuma (self-hosted) · Uptime Kuma
+HetrixTools            # HetrixTools · HetrixTools
+updown.io              # updown.io · updown.io

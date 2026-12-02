@@ -1,0 +1,7 @@
+# Web archivers: save copies of pages for preservation.
+# Format: <user-agent pattern>  # <name> · <operator>
+
+ia_archiver            # Alexa / Internet Archive crawler · Internet Archive
+archive.org_bot        # Wayback Machine crawler · Internet Archive
+heritrix               # Heritrix archival crawler · Internet Archive (open source)
+ArchiveBot             # ArchiveBot · ArchiveTeam

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" role="img" aria-label="user-agents.txt">
+  <title>user-agents.txt</title>
+  <path d="M15 4h25l14 14v38a4 4 0 0 1-4 4H15a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" fill="#34d399"/>
+  <path d="M40 4v10a4 4 0 0 0 4 4h10z" fill="#a7f3d0"/>
+  <rect x="18" y="25" width="28" height="11" rx="5.5" fill="#0b1f17"/>
+  <circle cx="28" cy="30.5" r="2.3" fill="#34d399"/>
+  <circle cx="36" cy="30.5" r="2.3" fill="#34d399"/>
+  <rect x="18" y="40" width="28" height="5" rx="2.5" fill="#0b1f17" opacity=".8"/>
+  <rect x="18" y="49" width="20" height="5" rx="2.5" fill="#0b1f17" opacity=".55"/>
+</svg>

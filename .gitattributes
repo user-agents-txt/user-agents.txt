@@ -1,0 +1,4 @@
+* text=auto eol=lf
+lists/** linguist-generated=true
+src/data.js linguist-generated=true
+src/data.cjs linguist-generated=true

@@ -1,0 +1,150 @@
+// Builds the published lists from sources/*.txt plus the AI bot patterns from AI Bots DB.
+// Usage: node scripts/build.mjs [--check]   (--check fails if generated files are out of date)
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const check = process.argv.includes('--check');
+const require = createRequire(import.meta.url);
+
+/** Category order also decides the order in all-bots.txt and the README. */
+export const CATEGORIES = [
+  ['ai-bots', 'AI crawlers, fetchers and agents (from AI Bots DB)'],
+  ['search-engines', 'Search engine crawlers'],
+  ['seo-tools', 'SEO and marketing crawlers'],
+  ['monitoring', 'Uptime, performance and synthetic monitoring'],
+  ['social-previews', 'Link preview fetchers for chat and social apps'],
+  ['feed-readers', 'RSS and Atom feed readers'],
+  ['archivers', 'Web archivers'],
+  ['http-clients', 'HTTP clients, scraping libraries and headless browsers'],
+];
+
+/** Parse a source file: one pattern per line, "#" starts a comment. */
+function parseSource(text) {
+  return text
+    .split(/\r?\n/)
+    .map((line, i) => {
+      const [code, ...rest] = line.split('#');
+      const [name = '', operator = ''] = rest.join('#').split('·').map((x) => x.trim());
+      return { pattern: code.trim(), name: name || null, operator: operator || null, line: i + 1 };
+    })
+    .filter((e) => e.pattern);
+}
+
+/** AI bot patterns come from the ai-bots-db package so the two projects never drift apart. */
+function aiBotPatterns() {
+  const bots = require('ai-bots-db/bots.json');
+  return bots.filter((b) => b.userAgent && b.status === 'active').map((b) => ({
+    pattern: b.userAgent.pattern,
+    name: b.name,
+    operator: b.operator.name === 'Unknown' ? null : b.operator.name,
+    line: 0,
+  }));
+}
+
+const errors = [];
+const seen = new Map();
+const lists = {};
+const records = [];
+
+for (const [id] of CATEGORIES) {
+  let entries;
+  if (id === 'ai-bots') {
+    entries = aiBotPatterns();
+  } else {
+    const file = join(ROOT, 'sources', `${id}.txt`);
+    if (!existsSync(file)) {
+      errors.push(`sources/${id}.txt is missing`);
+      continue;
+    }
+    entries = parseSource(readFileSync(file, 'utf8'));
+  }
+  const patterns = [];
+  for (const { pattern, name, operator, line } of entries) {
+    const where = line ? `sources/${id}.txt:${line}` : `ai-bots (from ai-bots-db)`;
+    const key = pattern.toLowerCase();
+    if (pattern.length < 3) errors.push(`${where}: "${pattern}" is shorter than 3 characters`);
+    if (/[\t\r\n]/.test(pattern)) errors.push(`${where}: "${pattern}" contains a tab or line break`);
+    if (seen.has(key)) {
+      // AI Bots DB is the source of truth for AI bots; other lists must not repeat its patterns.
+      errors.push(`${where}: "${pattern}" is already listed in ${seen.get(key)}`);
+      continue;
+    }
+    seen.set(key, id);
+    patterns.push(pattern);
+    records.push({ pattern, name: name ?? pattern, operator: operator ?? null, category: id });
+  }
+  lists[id] = patterns.sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' }));
+}
+
+// Every source file must belong to a known category.
+for (const f of readdirSync(join(ROOT, 'sources'))) {
+  const id = f.replace(/\.txt$/, '');
+  if (!CATEGORIES.some(([c]) => c === id)) errors.push(`sources/${f}: unknown category (add it to CATEGORIES)`);
+}
+
+if (errors.length) {
+  console.error(`✖ ${errors.length} problem(s):\n${errors.map((e) => `  - ${e}`).join('\n')}`);
+  process.exit(1);
+}
+
+// ---- Outputs -------------------------------------------------------------------------------
+const changed = [];
+const write = (rel, content) => {
+  const path = join(ROOT, rel);
+  const current = existsSync(path) ? readFileSync(path, 'utf8') : null;
+  if (current === content) return;
+  changed.push(rel);
+  if (!check) {
+    mkdirSync(dirname(path), { recursive: true });
+    writeFileSync(path, content);
+  }
+};
+
+const all = CATEGORIES.flatMap(([id]) => lists[id]);
+for (const [id] of CATEGORIES) write(`lists/${id}.txt`, lists[id].join('\n') + '\n');
+write('lists/all-bots.txt', all.join('\n') + '\n');
+
+const index = Object.fromEntries(CATEGORIES.map(([id]) => [id, lists[id]]));
+write('lists/index.json', JSON.stringify(index, null, 2) + '\n');
+
+// JSON next to every text list, plus one detailed file with names and operators.
+for (const [id] of CATEGORIES) write(`lists/${id}.json`, JSON.stringify(lists[id], null, 2) + '\n');
+write('lists/all-bots.json', JSON.stringify(all, null, 2) + '\n');
+const order = new Map(CATEGORIES.map(([id], i) => [id, i]));
+records.sort((a, b) => order.get(a.category) - order.get(b.category) || a.pattern.localeCompare(b.pattern, 'en', { sensitivity: 'base' }));
+write('lists/bots.json', JSON.stringify(records, null, 2) + '\n');
+write(
+  'src/data.js',
+  `// Generated by scripts/build.mjs. Do not edit.\nexport const CATEGORIES = ${JSON.stringify(CATEGORIES.map(([id, label]) => ({ id, label })), null, 2)};\n\nexport const LISTS = ${JSON.stringify(index, null, 2)};\n`,
+);
+
+write(
+  'src/data.cjs',
+  `// Generated by scripts/build.mjs. Do not edit.\n'use strict';\nexports.CATEGORIES = ${JSON.stringify(CATEGORIES.map(([id, label]) => ({ id, label })), null, 2)};\n\nexports.LISTS = ${JSON.stringify(index, null, 2)};\n`,
+);
+
+// README table of lists
+const readmePath = join(ROOT, 'README.md');
+if (existsSync(readmePath)) {
+  const readme = readFileSync(readmePath, 'utf8');
+  const table = [
+    '| List | JSON | What it contains | Patterns |',
+    '|---|---|---|:-:|',
+    ...CATEGORIES.map(([id, label]) => `| [\`${id}.txt\`](lists/${id}.txt) | [\`${id}.json\`](lists/${id}.json) | ${label} | ${lists[id].length} |`),
+    `| [\`all-bots.txt\`](lists/all-bots.txt) | [\`all-bots.json\`](lists/all-bots.json) | **Every list above, combined** | **${all.length}** |`,
+    `| | [\`bots.json\`](lists/bots.json) | **Every bot with its name, operator and category** | **${all.length}** |`,
+  ].join('\n');
+  const next = readme
+    .replace(/<!-- LISTS:START -->[\s\S]*?<!-- LISTS:END -->/, `<!-- LISTS:START -->\n<!-- Generated by scripts/build.mjs. Do not edit by hand. -->\n${table}\n<!-- LISTS:END -->`)
+    .replace(/<!-- TOTAL -->\d*<!-- \/TOTAL -->/g, `<!-- TOTAL -->${all.length}<!-- /TOTAL -->`);
+  write('README.md', next);
+}
+
+if (check && changed.length) {
+  console.error(`✖ Generated files are out of date. Run "npm run build".\n${changed.map((c) => `  - ${c}`).join('\n')}`);
+  process.exit(1);
+}
+console.log(check ? '✔ Generated files are up to date' : `✔ Built ${all.length} patterns in ${CATEGORIES.length} lists (${changed.length} file(s) changed)`);

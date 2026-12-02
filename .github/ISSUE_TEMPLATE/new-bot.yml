@@ -1,0 +1,40 @@
+name: 🕵️ Spotted a new bot?
+description: Report a bot that is missing from the lists. A log line is enough!
+title: 'New bot: '
+labels: ['new-bot']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for hunting! 🕵️ **Only the user-agent is required.**
+        AI crawlers are tracked in [AI Bots DB](https://github.com/ai-bots-db/ai-bots-db/issues/new?template=new-bot.yml); report those there.
+  - type: textarea
+    id: user-agent
+    attributes:
+      label: User-agent or log line
+      description: Paste the line from your server logs. Remove your own IPs or personal data if you prefer.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Which list should it go in? (if you know)
+      options:
+        - Not sure
+        - search-engines
+        - seo-tools
+        - monitoring
+        - social-previews
+        - feed-readers
+        - archivers
+        - http-clients
+  - type: input
+    id: operator
+    attributes:
+      label: Who runs it? (if known)
+  - type: textarea
+    id: sources
+    attributes:
+      label: Links (if any)
+      description: The bot's documentation page, or anything that confirms what it is.

@@ -1,0 +1,18 @@
+# SEO and marketing crawlers: backlink indexes, site audits and rank trackers.
+# Format: <user-agent pattern>  # <name> · <operator>
+
+AhrefsBot              # AhrefsBot · Ahrefs
+AhrefsSiteAudit        # Site Audit · Ahrefs
+SemrushBot             # SemrushBot · Semrush
+MJ12bot                # Majestic crawler · Majestic
+DotBot                 # DotBot · Moz
+rogerbot               # Moz site crawler · Moz
+BLEXBot                # BLEXBot · WebMeUp
+DataForSeoBot          # DataForSeoBot · DataForSEO
+SerpstatBot            # SerpstatBot · Serpstat
+Screaming Frog SEO Spider # SEO Spider · Screaming Frog
+SiteAuditBot           # Site audit crawler · Semrush
+Barkrowler             # Barkrowler · Babbar
+SEOkicks               # SEOkicks crawler · SEOkicks
+Sitebulb               # Sitebulb crawler · Sitebulb
+SeobilityBot           # Seobility crawler · Seobility
